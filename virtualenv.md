@@ -1,26 +1,27 @@
-### Create venv
+## Create venv
     $ mkdir myproject
     $ cd myproject
     $ virtualenv venv
     New python executable in venv/bin/python
     Installing setuptools, pip............done.
 
-### Install Flask in venv
-Windows:  
+## Install Flask in venv
+### Windows:  
 
     $ venv\Scripts\activate
     (venv) $ pip install Flask
     (venv) $ deactivate
 
-### Usage
-Windows:  
+## Usage
+### Windows:  
 
     $ cd myproject
     $ venv\Scripts\activate
     (venv) $ ...
     (venv) $ deactivate
 
-### Issues
+## Issues
+### Windows:  
 If you use PowerShell there might be an error:  
 
     ...cannot be loaded because the execution of scripts is disabled on
