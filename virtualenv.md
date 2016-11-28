@@ -38,7 +38,8 @@ In that case you need to change the PowerShell Script Execution Policy:
 
         $ set FLASK_APP=hello.py
         $ flask run
-        Error: Could not locate Flask application. You did not provide the FLASK_APP environment variable.
+        Error: Could not locate Flask application. 
+        You did not provide the FLASK_APP environment variable.
 In that case instead of using `set FLASK_APP = hello.py`, try `$env:FLASK_APP = "hello.py"`
 
 
